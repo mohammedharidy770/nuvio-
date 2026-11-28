@@ -1,0 +1,6 @@
+{
+  "name": "Nuvio",
+  "description": "Personal operating system for tasks, habits, focus, prayer times, wellness, notes, and AI assistance.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
